@@ -5,6 +5,8 @@
 | Project | What it is | Licence |
 |---|---|---|
 | [**Nib**](https://github.com/NXGCodes/nib) | A file manager and code editor in one PHP file | GPL-3 |
+| [**Gauge**](https://github.com/NXGCodes/gauge) | Server health and maintenance in one PHP file | MIT |
+| [**Duet**](https://github.com/NXGCodes/duet) | Watch a film together, far apart: a private watch party for two | MIT |
 | [**Linkly**](https://github.com/NXGCodes/linkly) | Self-hosted link-in-bio pages with API, CLI and MCP server | MIT |
 
 [Website](https://nxgcodes.com) · [Scripts](https://nxgcodes.com/scripts) · [Blog](https://nxgcodes.com/blog/) · [Contact](https://nxgcodes.com/contact)
