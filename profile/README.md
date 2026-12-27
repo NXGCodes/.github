@@ -9,6 +9,7 @@
 | [**Duet**](https://github.com/NXGCodes/duet) | Watch a film together, far apart: a private watch party for two | MIT |
 | [**Ferry**](https://github.com/NXGCodes/ferry) | Send large files with a link from your own server | MIT |
 | [**Hop**](https://github.com/NXGCodes/hop) | Short links you can say out loud, on your own server | MIT |
+| [**Pulse**](https://github.com/NXGCodes/pulse) | Uptime monitoring with alerts and a status page | MIT |
 | [**Linkly**](https://github.com/NXGCodes/linkly) | Self-hosted link-in-bio pages with API, CLI and MCP server | MIT |
 
 [Website](https://nxgcodes.com) · [Scripts](https://nxgcodes.com/scripts) · [Blog](https://nxgcodes.com/blog/) · [Contact](https://nxgcodes.com/contact)
